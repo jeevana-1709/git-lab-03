@@ -1,2 +1,6 @@
 Initial project file.
+<<<<<<< HEAD
 This is the second feature.
+=======
+This is the first feature.
+>>>>>>> feature-1
