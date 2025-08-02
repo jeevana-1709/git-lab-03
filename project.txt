@@ -1,1 +1,2 @@
 Initial project file.
+This is the second feature.
