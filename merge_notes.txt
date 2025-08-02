@@ -1,0 +1,1 @@
+Conflicts were resolved by combining changes from feature-1 and feature-2 branches.
